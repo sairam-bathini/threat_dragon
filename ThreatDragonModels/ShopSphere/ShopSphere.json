@@ -1,0 +1,21 @@
+{
+  "version": "2.6.2",
+  "release_version": "1.0",
+  "released_at": "2026-12-09",
+  "summary": {
+    "title": "ShopSphere",
+    "owner": "Sairam B",
+    "description": "ShopSphere is deployed in a public cloud environment.\nMain components:\n1. Customer Web Browser\n- Used by customers to access the shopping application.\n- Communicates with the web application over HTTPS.\n2. Admin Web Portal\n- Separate web interface used by administrators and customer support personnel.\n- Accessible through the internet.\n- Uses the same backend API as the customer application.\n3. Web Frontend\n- Single-page application hosted using a cloud object storage service and CDN.\n- Communicates with backend APIs.\n4. API Gateway\n- Public entry point for application APIs.\n- Provides routing and basic request handling.\n- Exposes REST APIs over HTTPS.\n5. Authentication Service\n- Cloud identity service used for customer and employee authentication.\n- Issues access tokens and refresh tokens.\n- Supports username/password authentication.\n- MFA is currently enabled for administrators but not mandatory for customers.\n6. Order Service\n- Handles carts, checkout, order creation, and order status.\n- Runs as a containerized microservice.\n7. Product Service\n- Handles product catalog, product descriptions, pricing, and inventory information.\n- Runs as a containerized microservice.\n8. Customer Service\n- Handles customer profile information and addresses.\n- Runs as a containerized microservice.\n9. Payment Service\n- Handles communication between ShopSphere and the external payment provider.\n- Stores payment transaction identifiers.\n- The application does not intentionally store full card numbers.\n10. Notification Service\n- Sends order confirmation emails and SMS messages.\n- Uses an external email/SMS provider.\n11. PostgreSQL Database\n- Stores customer, order, product, and inventory information.\n- Used by multiple backend services.\n12. Redis Cache\n- Used for shopping carts, session-related data, and frequently accessed product information.\n13. Object Storage\n- Stores product images and documents uploaded by administrators.\n14. External Payment Provider\n- Third-party payment service used to process customer payments.\n- Receives order and payment information.\n15. External Email/SMS Provider\n- Used for customer notifications.\n16. Logging and Monitoring Platform\n- Collects application logs, API logs, authentication logs, and infrastructure logs.\n- Security monitoring is performed by the security team.",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 3,
+    "reviewer": "Sairam B",
+    "threatTop": 0
+  }
+}
